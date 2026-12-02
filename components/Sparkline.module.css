@@ -1,6 +1,7 @@
 .chart {
   position: relative;
   height: 96px;
+  margin-top: 18px;
   color: var(--muted);
   cursor: crosshair;
   touch-action: pan-y;
@@ -56,7 +57,7 @@
 }
 
 .labelBelow {
-  transform: translateY(25%);
+  transform: translateY(30%);
 }
 
 .crosshair {

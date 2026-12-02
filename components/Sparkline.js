@@ -73,7 +73,7 @@ export default function Sparkline({ points, target, range, trend, marks }) {
 
       {hasTarget && (
         <span
-          className={`${styles.targetLabel} ${targetEdge === "above" ? styles.labelBelow : ""}`}
+          className={`${styles.targetLabel} ${targetEdge === "below" ? styles.labelBelow : ""}`}
           style={{ top: `${(targetY / H) * 100}%` }}
         >
           {targetText}
