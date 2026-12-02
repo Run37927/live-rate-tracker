@@ -11,7 +11,7 @@ const HISTORY_MS = 10 * 60_000;
 const MAX_TICKS = 2000;
 const RANGES = ["24H", "7D", "30D", "90D"];
 const DEFAULT_PAIRS = ["CAD-VND", "CAD-IDR"];
-const DEFAULT_GOALS = { "CAD-IDR": 13000 };
+const DEFAULT_GOALS = { "CAD-VND": 19000, "CAD-IDR": 13000 };
 
 function usePersistentState(key, initial) {
   const [value, setValue] = useState(initial);
