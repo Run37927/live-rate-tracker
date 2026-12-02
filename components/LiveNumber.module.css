@@ -1,0 +1,35 @@
+.number {
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.04em;
+}
+
+.changed {
+  border-radius: 6px;
+  animation: settle 2.4s ease-out forwards;
+}
+
+.up {
+  --flash: var(--up);
+  --flash-bg: var(--up-soft);
+}
+
+.down {
+  --flash: var(--down);
+  --flash-bg: var(--down-soft);
+}
+
+@keyframes settle {
+  0% {
+    color: var(--flash);
+    background: var(--flash-bg);
+  }
+  60% {
+    color: var(--flash);
+    background: transparent;
+  }
+  100% {
+    color: inherit;
+    background: transparent;
+  }
+}
